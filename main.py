@@ -66,7 +66,7 @@ st.markdown(
     }
 
     .card {
-        background: linear-gradient(135deg, #ffffff, #fff5f7);
+        background: linear-gradient(135deg, #ffc0cb, #ffafbd);
         padding: 30px;
         border-radius: 20px;
         box-shadow: 0 8px 25px rgba(0,0,0,0.15);
@@ -133,7 +133,7 @@ st.markdown(
 
 
 st.markdown(
-    f"<div class='title'>💖 Happy Birthday My Future Wife {wife_name} 💖</div>",
+    f"<div class='title'>💖 Happy Birthday My Dear Future Wife {wife_name} 💖</div>",
     unsafe_allow_html=True
 )
 
@@ -175,22 +175,22 @@ st.markdown(
 st.markdown(
     f"""
     <div class='card'>
-    <h3 style='color: #d63384; text-align: center;'>A Special Message Just For You</h3>
-    <p>Today, {birthday_date.strftime('%d %B %Y')}, marks another year of blessings as the world became more beautiful when you were born 🌸</p>
+    <h3 style='color: #000000; text-align: center; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);'>A Special Message Just For You</h3>
+    <p style='color: #000000;'>Today, {birthday_date.strftime('%d %B %Y')}, marks another year of blessings as the world became more beautiful when you were born 🌸</p>
 
-    <p>My dearest {wife_name}, you are the melody in my silence, the light in my darkness,
+    <p style='color: #000000;'>My dearest {wife_name}, you are the melody in my silence, the light in my darkness,
     and the rhythm of my heartbeat. Your presence in my life has painted colors in places I thought were gray.</p>
 
-    <p>I do not claim to be perfect, but I promise that I will always be sincere with you and in our journey together.
+    <p style='color: #000000;'>I do not claim to be perfect, but I promise that I will always be sincere with you and in our journey together.
     I will stand by your side with honesty and respect, and I will carry this relationship forward with love and commitment.
     You are not just my future wife, but the most beautiful reality of this new chapter of my life.</p>
-    
-    <p>I promise to always respect you, support you, protect you, and love you with every fiber of my being.
+
+    <p style='color: #000000;'>I promise to always respect you, support you, protect you, and love you with every fiber of my being.
     You are not just my future wife, but my best friend, my confidant, and my soulmate.</p>
 
-    <p><b>With all my respect and growing love 💕</b></p>
+    <p style='color: #000000;'><b>With all my respect and growing love 💕</b></p>
 
-    <p><b>From your devoted future husband 💍</b></p>
+    <p style='color: #000000;'><b>From your devoted future husband 💍</b></p>
     </div>
     """,
     unsafe_allow_html=True
@@ -200,8 +200,8 @@ st.markdown(
 st.markdown(
     f"""
     <div class='card'>
-    <h3 style='color: #d63384; text-align: center;'>Why You're Special</h3>
-    <ul style='font-size: 16px;'>
+    <h3 style='color: #000000; text-align: center; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);'>Why You're Special</h3>
+    <ul style='font-size: 16px; color: #000000;'>
         <li>My future wife, you are the part of my life that lights up every single day 🌞✨</li>
         <li>I promise to cherish you with love and respect every single moment 💖🤝</li>
         <li>You are the most beautiful answer to all my prayers 🙏💫</li>
