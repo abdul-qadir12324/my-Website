@@ -2,7 +2,7 @@ import streamlit as st
 from datetime import date
 
 # 🔽 YAHAN CHANGE KARO
-wife_name = "kashaf"          # <-- Yahan apni future wife ka naam likho
+wife_name = "kashf"          # <-- Yahan apni future wife ka naam likho
 birthday_date = date(2026, 1 , 17 )  # <-- YYYY, MM, DD format
 
 # Set page configuration
